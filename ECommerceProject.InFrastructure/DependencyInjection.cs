@@ -1,4 +1,7 @@
-﻿using ECommerceProject.Infrastructure.Data.DbContexts;
+﻿using ECommerceProject.Domain.Contracts;
+using ECommerceProject.Infrastructure.Data.DbContexts;
+using ECommerceProject.Infrastructure.DataSeeding;
+using ECommerceProject.Infrastructure.Repositories;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
@@ -14,6 +17,8 @@ namespace ECommerceProject.Infrastructure
                 options.UseSqlServer(config.GetConnectionString("DefaultConnection"));
 
             });
+            services.AddKeyedScoped<IDataSeeder, CatalogDataSeeder>("Catalog");
+            services.AddScoped<IUnitOfWork, UnitOfWork>();
      
             return services;
         }

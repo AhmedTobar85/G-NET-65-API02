@@ -2,5 +2,5 @@
   <Project Path="ECommerceProject.Api/ECommerceProject.Api.csproj" />
   <Project Path="ECommerceProject.Domain/ECommerceProject.Domain.csproj" />
   <Project Path="ECommerceProject.InFrastructure/ECommerceProject.Infrastructure.csproj" />
-  <Project Path="ECommerceProject.UseCases/ECommerceProject.UseCases.csproj" />
+  <Project Path="ECommerceProject.UseCases/ECommerceProject.Application.csproj" />
 </Solution>

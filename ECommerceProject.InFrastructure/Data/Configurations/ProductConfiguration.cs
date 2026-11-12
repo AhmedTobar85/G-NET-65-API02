@@ -22,12 +22,12 @@ namespace ECommerceProject.Infrastructure.Data.Configurations
 
             builder.HasOne(p => p.ProductBrand)
                 .WithMany(pb => pb.Products)
-                .HasForeignKey(p => p.ProductBrandId)
+                .HasForeignKey(p => p.BrandId)
                 .OnDelete(DeleteBehavior.NoAction);
 
             builder.HasOne(p => p.ProductType)
                 .WithMany(pb => pb.Products)
-                .HasForeignKey(p => p.ProductTypeId)
+                .HasForeignKey(p => p.TypeId)
                 .OnDelete(DeleteBehavior.NoAction);
 
             builder.HasIndex(pt => pt.Name);

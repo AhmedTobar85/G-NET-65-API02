@@ -4,10 +4,9 @@ using System.Text;
 
 namespace ECommerceProject.Domain.Entities
 {
-    public abstract class BaseEntity
+    public abstract class BaseEntity<TKey>
     {
-        public Guid Id { get; set; }
-        public DateTimeOffset CreatedAt { get; set; }
-        public DateTimeOffset? UpdatedAt { get; set; }
+        public TKey Id { get; set; }
+     
     }
 }
